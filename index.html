@@ -376,6 +376,7 @@
     .speaker-tiles[data-cols="2"] { grid-template-columns: repeat(2, 1fr); }
     .speaker-tiles[data-cols="3"] { grid-template-columns: repeat(3, 1fr); }
     .speaker-tiles[data-cols="4"] { grid-template-columns: repeat(4, 1fr); }
+    .speaker-tiles[data-cols="5"] { grid-template-columns: repeat(5, 1fr); }
     .speaker-tile {
       background: rgba(255,255,255,0.12);
       backdrop-filter: blur(14px) saturate(160%);
@@ -492,7 +493,8 @@
     }
     @media (max-width: 540px) {
       .speaker-tiles[data-cols="3"],
-      .speaker-tiles[data-cols="4"] {
+      .speaker-tiles[data-cols="4"],
+      .speaker-tiles[data-cols="5"] {
         grid-template-columns: repeat(2, 1fr);
       }
       .speaker-tile { padding: 10px 6px; }
@@ -1724,7 +1726,7 @@
           <p class="event-desc">Most annual plans fail not because the goals were wrong, but because they were never reduced to a few decisions the owner can act on. Two experts turn 2027 goals into five decisions — budget, staffing, capacity, and being found first — you can make before January.</p>
           <div class="speaker-showcase">
             <div class="speaker-showcase-label">Featured Panelists</div>
-            <div class="speaker-tiles" data-cols="4">
+            <div class="speaker-tiles" data-cols="5">
               <div class="speaker-tile">
                 <img class="speaker-thumb" src="December-15/Mary.jpg" alt="Mary Claire Materna" />
                 <div>
@@ -1751,6 +1753,13 @@
                 <div>
                   <div class="speaker-tile-name">Jane Santangelo</div>
                   <div class="speaker-tile-role">AJS Client Consulting</div>
+                </div>
+              </div>
+              <div class="speaker-tile">
+                <img class="speaker-thumb" src="December-15/Kara.jpg" alt="Kara McClanahan" />
+                <div>
+                  <div class="speaker-tile-name">Kara McClanahan</div>
+                  <div class="speaker-tile-role">Aesthetic Practice Partners</div>
                 </div>
               </div>
             </div>
